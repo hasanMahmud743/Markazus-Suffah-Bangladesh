@@ -1,0 +1,266 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* Bangla Font Classes */
+
+.noto-sans-bengali {
+  font-family: "Noto Sans Bengali", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+.tiro-bangla-regular {
+  font-family: "Tiro Bangla", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tiro-bangla-regular-italic {
+  font-family: "Tiro Bangla", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.hind-siliguri-light {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.hind-siliguri-regular {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.hind-siliguri-medium {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.hind-siliguri-semibold {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.hind-siliguri-bold {
+  font-family: "Hind Siliguri", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Islamic Academy Design System - Peaceful & Modern */
+
+@layer base {
+  :root {
+    /* Islamic Academy Color Palette */
+    --background: 0 0% 98%;
+    --foreground: 0 0% 18%;
+
+    /* Primary - Calming Islamic orange */
+    --primary: 25 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 25 50% 95%;
+
+    /* Primary - Calming Islamic Green */
+    /* --primary: 162 85% 25%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 162 70% 35%; */
+
+    /* Secondary - Peaceful Blue */
+    --secondary: 207 44% 75%;
+    --secondary-foreground: 0 0% 18%;
+    --secondary-soft: 207 35% 90%;
+
+    /* Academy Colors */
+    --academy-green: 25 100% 50%;
+    --academy-blue: 210 35% 60%;
+    --academy-gold: 25 100% 50%;
+    --academy-sage: 210 15% 80%;
+
+    /* Neutral Palette */
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --accent: 142 25% 95%;
+    --accent-foreground: 0 0% 18%;
+
+    /* Card & Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 18%;
+
+    /* Interactive Elements */
+    --border: 0 0% 90%;
+    --input: 0 0% 95%;
+    --ring: 142 45% 65%;
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(
+      90deg,
+      hsl(142, 11%, 35%),
+      hsl(240, 8%, 69%)
+    );
+    --gradient-soft: linear-gradient(
+      145deg,
+      hsl(0, 0%, 100%),
+      hsl(207, 19%, 91%)
+    );
+    --gradient-accent: linear-gradient(
+      90deg,
+      hsl(141, 86%, 30%),
+      hsl(240, 8%, 69%)
+    );
+    --gradient-stay: linear-gradient(
+      90deg,
+      hsl(141, 93%, 5%),
+      hsl(240, 8%, 69%)
+    );
+
+    /* Shadows */
+    --shadow-soft:
+      0 2px 15px -3px hsl(0 0% 0% / 0.07), 0 10px 20px -2px hsl(0 0% 0% / 0.04);
+    --shadow-medium:
+      0 4px 25px -5px hsl(0 0% 0% / 0.1), 0 20px 30px -5px hsl(0 0% 0% / 0.08);
+    --shadow-islamic: 0 8px 30px -12px hsl(142 45% 65% / 0.25);
+
+    /* Animation Variables */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-light;
+  }
+}
+
+@layer components {
+  /* Islamic Academy Custom Classes */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  .soft-gradient {
+    background: var(--gradient-soft);
+  }
+
+  .accent-gradient {
+    background: var(--gradient-accent);
+  }
+
+  .shadow-islamic {
+    box-shadow: var(--shadow-islamic);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+
+  /* Islamic Pattern Background */
+  .islamic-pattern {
+    background-image: radial-gradient(
+      circle at 1px 1px,
+      hsl(var(--primary) / 0.05) 1px,
+      transparent 0
+    );
+    background-size: 20px 20px;
+  }
+
+  /* Hover Animations */
+  .hover-lift {
+    @apply transform transition-all duration-300 hover:-translate-y-2 hover:shadow-medium;
+  }
+
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-islamic;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
